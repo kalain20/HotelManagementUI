@@ -1,0 +1,52 @@
+# --- Dépendances ---
+node_modules/
+
+# --- Build et Sortie ---
+dist/
+.angular/
+# Dossier de sortie de production
+/www
+# Anciens dossiers de build
+out/
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# --- Tests ---
+/coverage/
+/reports/
+# Fichiers de configuration de Karma/Protractor si générés dynamiquement
+*.lcov
+
+# --- Environnement ---
+# Ne jamais committer vos clés API ou secrets
+.env
+src/environments/environment.prod.ts
+# Si vous créez des fichiers d'environnement locaux spécifiques
+.env.local
+
+# --- IDEs et Éditeurs ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+
+# --- Divers ---
+.npm/
+.yarn/
+# Cache de build pour les librairies
+.cache/
