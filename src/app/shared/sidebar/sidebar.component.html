@@ -1,0 +1,18 @@
+<mat-sidenav-container class="sidenav-container">
+    <mat-sidenav mode="side" opened fixedInViewport>
+      <div class="logo">🏨 Hotel Management</div>
+      <mat-nav-list>
+        <a mat-list-item routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+        <a mat-list-item routerLink="/clients" routerLinkActive="active">Clients</a>
+        <a mat-list-item routerLink="/checkin" routerLinkActive="active">Check-in / Check-out</a>
+        <a mat-list-item routerLink="/facturation" routerLinkActive="active">Facturation</a>
+        <a mat-list-item routerLink="/rapports" routerLinkActive="active">Rapports</a>
+      </mat-nav-list>
+    </mat-sidenav>
+    <mat-sidenav-content>
+      <app-header></app-header>
+      <main class="content">
+        <router-outlet></router-outlet>
+      </main>
+    </mat-sidenav-content>
+  </mat-sidenav-container>

@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "webpack serve --mode development --open",
-    "build": "webpack --mode production"
+    "test": "ng test",
+    "build": "ng build",
+    "start": "ng serve"
   },
   "repository": {
     "type": "git",
@@ -19,20 +20,25 @@
   "homepage": "https://github.com/kalain20/HotelManagementUI#readme",
   "description": "",
   "dependencies": {
-    "@angular/common": "^19.2.20",
-    "@angular/compiler": "^19.2.20",
-    "@angular/core": "^19.2.20",
-    "@angular/platform-browser": "^19.2.20",
-    "@angular/platform-browser-dynamic": "^19.2.20",
+    "@angular/cdk": "^21.2.5",
+    "@angular/common": "^21.2.7",
+    "@angular/compiler": "^21.2.7",
+    "@angular/core": "^21.2.7",
+    "@angular/forms": "^21.2.7",
+    "@angular/material": "^21.2.5",
+    "@angular/platform-browser": "^21.2.7",
+    "@angular/platform-browser-dynamic": "^21.2.0",
+    "@angular/router": "^21.2.7",
     "rxjs": "^7.8.2",
     "ts-helpers": "^1.1.2",
     "zone.js": "^0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.2.23",
+    "@angular-devkit/build-angular": "^21.2.6",
+    "@angular/compiler-cli": "^21.2.7",
     "@ngtools/webpack": "^19.2.23",
     "html-webpack-plugin": "^5.6.6",
-    "typescript": "^5.8.3",
+    "typescript": "^6.0.2",
     "webpack": "^5.105.4",
     "webpack-cli": "^7.0.2",
     "webpack-dev-server": "^5.2.3"
