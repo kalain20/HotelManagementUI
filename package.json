@@ -1,0 +1,40 @@
+{
+  "name": "hotelmanagementui",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalain20/HotelManagementUI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kalain20/HotelManagementUI/issues"
+  },
+  "homepage": "https://github.com/kalain20/HotelManagementUI#readme",
+  "description": "",
+  "dependencies": {
+    "@angular/common": "^19.2.20",
+    "@angular/compiler": "^19.2.20",
+    "@angular/core": "^19.2.20",
+    "@angular/platform-browser": "^19.2.20",
+    "@angular/platform-browser-dynamic": "^19.2.20",
+    "rxjs": "^7.8.2",
+    "ts-helpers": "^1.1.2",
+    "zone.js": "^0.15.1"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^19.2.23",
+    "@ngtools/webpack": "^19.2.23",
+    "html-webpack-plugin": "^5.6.6",
+    "typescript": "^5.8.3",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
